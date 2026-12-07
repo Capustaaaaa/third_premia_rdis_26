@@ -11,7 +11,7 @@ const mainNominations = [
 ];
 
 const EXPECTED_SPECIAL_COUNT = 10;
-const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxvexMb2ZeNdXot1e0sAshaTw3-uaJ01vWjC9KbWuBz3nJhL5fiRtzp9IGNqsuW3FNEEg/exec";
+const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzVwHjSMQ6z5MyFJC-k0jxooeIVHt6FFV8tzojChbCR8GeMjp5okhDVDm-0LNLQXwSFhg/exec";
 const selected = Object.create(null);
 const $ = (selector) => document.querySelector(selector);
 const escapeHtml = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({
